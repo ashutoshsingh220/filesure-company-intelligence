@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #f6f8fb;
+  --color-ink: #243244;
+  --color-navy: #142a43;
+  --color-muted: #718096;
+  --color-line: #e3e8ee;
+  --color-accent: #28745f;
+  --font-sans: "Inter", "Segoe UI", ui-sans-serif, system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; }

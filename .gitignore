@@ -1,0 +1,21 @@
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+.vercel/
+.env*
+!.env.example
+*.log
+.DS_Store
+Thumbs.db
+
+# Keep shared VS Code project configuration trackable; ignore only local overrides.
+.vscode/*.local.json
+
+# Ignore per-user JetBrains state while keeping shared project settings trackable.
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/usage.statistics.xml
+.idea/shelf/
+.idea/httpRequests/
+.idea/dataSources/
